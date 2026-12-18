@@ -1,0 +1,6 @@
+{
+  "name": "SkillShow Fashion",
+  "description": "Discover bespoke fashion designs, stage virtual try-on references, explore independent designers and tailors, and submit custom garment requests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
